@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Atendja | Agente Inteligente para seu WhatsApp 24/7</title>
+  <meta name="description" content="Automatize o atendimento do seu negócio local no WhatsApp com um agente de inteligência artificial configurado sob medida. Teste grátis por 14 dias.">
+  <meta name="keywords" content="Atendja, chatbot whatsapp, inteligência artificial, atendimento automático, chatbot para negócios locais, automação whatsapp, chatbot curvelo, chatbot belo horizonte">
+  <meta name="author" content="Atendja">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://atendja.com.br/">
+  <meta property="og:title" content="Atendja — Agente Inteligente para seu WhatsApp 24/7">
+  <meta property="og:description" content="Um assistente de IA configurado com as informações do seu negócio local, atendendo seus clientes no WhatsApp dia e noite.">
+  <meta property="og:image" content="assets/logo.svg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Atendja — Agente Inteligente para seu WhatsApp 24/7">
+  <meta property="twitter:description" content="Automatize o atendimento do seu negócio local no WhatsApp com um agente de inteligência artificial configurado sob medida.">
+  <meta property="twitter:image" content="assets/logo.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- ─── HEADER / NAVIGATION ──────────────────────── -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="logo-brand">
+        <div class="logo-icon">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <text x="5" y="20" font-family="DM Serif Display, Georgia, serif" font-size="16" fill="#FFFFFF" font-weight="bold">A</text>
+            <path d="M20 6 Q24 10 24 14 Q24 18 20 22" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <path d="M22 4 Q27 9 27 14 Q27 19 22 24" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.6"/>
+          </svg>
+        </div>
+        <div class="logo-wordmark">
+          <span class="logo-name">Atendja</span>
+          <span class="logo-tagline">Agente Inteligente</span>
+        </div>
+      </a>
+      
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#problema" class="nav-link">O Problema</a></li>
+          <li><a href="#solucao" class="nav-link">A Solução</a></li>
+          <li><a href="#funcionalidades" class="nav-link">Recursos</a></li>
+          <li><a href="#planos" class="nav-link">Planos</a></li>
+          <li><a href="#como-funciona" class="nav-link">Como Iniciar</a></li>
+        </ul>
+      </nav>
+      
+      <div style="display: flex; align-items: center; gap: 16px;">
+        <button class="btn btn-primary btn-trial-trigger" id="btn-nav-cta" style="padding: 10px 20px; font-size: 11px;">Teste Grátis</button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ─── HERO SECTION ────────────────────────────── -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge-container">
+            <span class="hero-badge">
+              <span class="badge-dot"></span>
+              Disponível 24/7 · Agente IA 2026
+            </span>
+          </div>
+          <h1 class="hero-title">Seu negócio<br><span class="text-gradient">atendendo clientes</span><br><em>24h por dia</em></h1>
+          <p class="hero-sub">Um agente de inteligência artificial no seu WhatsApp, configurado com as informações do seu negócio, disponível a qualquer hora, sem você precisar estar online.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-trial-trigger" id="btn-hero-trial">Experimente 14 Dias Grátis</button>
+            <a href="#planos" class="btn btn-outline-white" id="btn-hero-plans">Ver Planos e Preços</a>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div style="position: relative;">
+            <!-- Simulador WhatsApp -->
+            <div class="phone-shell">
+              <!-- Top bar -->
+              <div class="phone-bar"></div>
+              <!-- Header -->
+              <div class="phone-header">
+                <div class="phone-avatar">A</div>
+                <div class="phone-user-info">
+                  <div class="phone-username" id="sim-agent-name">Atendja · CrossFit Norte</div>
+                  <div class="phone-status">online agora</div>
+                </div>
+              </div>
+              <!-- Message Area -->
+              <div class="phone-body" id="sim-chat-body">
+                <!-- Messages dynamic load -->
+              </div>
+              <!-- Typing Indicator -->
+              <div class="typing-bubble" id="sim-typing">
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+              </div>
+              <!-- Input layout -->
+              <div class="phone-footer">
+                <div class="phone-input">Mensagem...</div>
+                <button class="phone-send-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+              </div>
+            </div>
+            
+            <!-- Niche selector dynamic controls -->
+            <div class="simulator-controls">
+              <button class="niche-btn active" data-niche="gym" id="niche-btn-gym">CrossFit</button>
+              <button class="niche-btn" data-niche="laundry" id="niche-btn-laundry">Lavanderia</button>
+              <button class="niche-btn" data-niche="salon" id="niche-btn-salon">Salão</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 01 · PROBLEMA ───────────────────────────── -->
+    <section class="section" id="problema">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-tag">01 · O Problema</span>
+          <h2 class="section-title">O cliente que escapa<br>quando você não consegue atender</h2>
+          <p class="section-desc">Negócios locais perdem clientes todos os dias, não por falta de qualidade, mas porque a mensagem chegou fora do horário, a resposta demorou ou você estava ocupado atendendo quem já estava na loja.</p>
+        </div>
+        
+        <div class="problem-grid">
+          <div class="problem-card reveal">
+            <svg class="problem-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              <polyline points="12 8 12 12 14 14"></polyline>
+            </svg>
+            <h3 class="problem-title">Mensagens sem resposta</h3>
+            <p class="problem-desc">Clientes mandam mensagens às 22h perguntando sobre preços ou horários. Se você responder no dia seguinte, eles já fecharam com o concorrente.</p>
+          </div>
+          
+          <div class="problem-card reveal">
+            <svg class="problem-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              <path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 2"></path>
+              <line x1="12" y1="14" x2="12.01" y2="14"></line>
+            </svg>
+            <h3 class="problem-title">Dúvidas repetidas todo dia</h3>
+            <p class="problem-desc">"Qual o endereço?", "Qual o preço da mensalidade?", "Tem vaga amanhã?". Responder o óbvio toma o tempo que você deveria gastar melhorando o serviço.</p>
+          </div>
+          
+          <div class="problem-card reveal">
+            <svg class="problem-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+              <line x1="10" y1="14" x2="14" y2="18"></line>
+              <line x1="14" y1="14" x2="10" y2="18"></line>
+            </svg>
+            <h3 class="problem-title">Agendamentos perdidos</h3>
+            <p class="problem-desc">Sem um fluxo claro e imediato de agendamento na hora da conversa, os leads desistem ou esquecem de fechar a vaga.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 02 · NICHOS ─────────────────────────────── -->
+    <section class="section" id="nichos">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-tag">02 · Para quem é</span>
+          <h2 class="section-title">Feito para negócios<br>que atendem pessoas</h2>
+          <p class="section-desc">Desenvolvido para donos de negócios locais que dependem de agendamentos e respostas ativas no WhatsApp, mas não têm equipe dedicada 24h para vendas.</p>
+        </div>
+        
+        <div class="niches-grid reveal">
+          <div class="niche-card" data-niche="gym">
+            <svg class="niche-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="6" width="3" height="12" rx="1"></rect>
+              <rect x="5" y="8" width="2" height="8" rx="0.5"></rect>
+              <line x1="7" y1="12" x2="17" y2="12"></line>
+              <rect x="17" y="8" width="2" height="8" rx="0.5"></rect>
+              <rect x="19" y="6" width="3" height="12" rx="1"></rect>
+            </svg>
+            <span class="niche-name">CrossFit e Academias</span>
+          </div>
+          <div class="niche-card" data-niche="laundry">
+            <svg class="niche-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="3" width="16" height="18" rx="2"></rect>
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <circle cx="8" cy="5" r="1"></circle>
+              <circle cx="12" cy="5" r="0.5"></circle>
+              <circle cx="16" cy="5" r="0.5"></circle>
+              <circle cx="12" cy="14" r="4"></circle>
+            </svg>
+            <span class="niche-name">Lavanderias</span>
+          </div>
+          <div class="niche-card" data-niche="salon">
+            <svg class="niche-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="6" cy="6" r="3"></circle>
+              <circle cx="6" cy="18" r="3"></circle>
+              <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+              <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+              <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+            </svg>
+            <span class="niche-name">Salões de Beleza e Barbearias</span>
+          </div>
+          <div class="niche-card" data-niche="pilates">
+            <svg class="niche-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3c-1.2 2.5-3.5 4.5-6 5.5C8 9.5 10 11.5 12 14c2-2.5 4-4.5 6-5.5-2.5-1-4.8-3-6-5.5z"></path>
+              <path d="M12 14c-2-1.5-4.5-2.5-7-2.5 2.5 1.5 4.5 4 5.5 6.5.5-1 1-2 1.5-4z"></path>
+              <path d="M12 14c2-1.5 4.5-2.5 7-2.5-2.5 1.5-4.5 4-5.5 6.5-.5-1-1-2-1.5-4z"></path>
+              <path d="M3 20h18"></path>
+            </svg>
+            <span class="niche-name">Estúdios de Pilates e Yoga</span>
+          </div>
+          <div class="niche-card" data-niche="clinic">
+            <svg class="niche-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="5" ry="5"></rect>
+              <line x1="12" y1="8" x2="12" y2="16"></line>
+              <line x1="8" y1="12" x2="16" y2="12"></line>
+            </svg>
+            <span class="niche-name">Clínicas Médicas e Odonto</span>
+          </div>
+          <div class="niche-card" data-niche="spa">
+            <svg class="niche-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M12 5a3 3 0 1 0 0 6V5z"></path>
+              <path d="M12 19a3 3 0 1 0 0-6v6z"></path>
+              <path d="M19 12a3 3 0 1 0-6 0h6z"></path>
+              <path d="M5 12a3 3 0 1 0 6 0H5z"></path>
+            </svg>
+            <span class="niche-name">Centros de Estética e Spa</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ─── 03 · SOLUÇÃO ────────────────────────────── -->
+    <section class="section section-dark" id="solucao">
+      <div class="container">
+        <div class="solution-grid">
+          <div class="reveal">
+            <span class="section-tag">03 · A Solução</span>
+            <h2 class="section-title">Um agente configurado<br>especificamente para o seu negócio</h2>
+            <p class="section-desc" style="margin-bottom: 30px;">Não é um chatbot engessado de "digite 1 para X". O Atendja se comporta como um assistente treinado com as informações reais do seu negócio, respondendo de forma fluida e natural.</p>
+            
+            <div class="steps-list">
+              <div class="step-item">
+                <span class="step-num">01</span>
+                <div>
+                  <h4 class="step-title">Onboarding guiado</h4>
+                  <p class="step-desc">Conversamos por 30 minutos para levantar dados como horários, tabelas de preço, localização e regras do seu negócio.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">02</span>
+                <div>
+                  <h4 class="step-title">Configuração e Publicação</h4>
+                  <p class="step-desc">Toda a lógica e inteligência do agente são estruturadas por nossa equipe. O agente entra no ar no seu número em até 48h.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">03</span>
+                <div>
+                  <h4 class="step-title">Operação 24h e Atualizações</h4>
+                  <p class="step-desc">O agente assume o atendimento integral do número. Alterações de tabelas ou dados são atualizadas em até 48h úteis (até 2 vezes por mês).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="reveal">
+            <!-- Bloco de Retorno (ROI) -->
+            <div class="roi-box">
+              <h3 class="roi-title">O que muda no seu negócio</h3>
+              <div class="roi-grid">
+                <div class="roi-item">
+                  <div class="roi-value">24h</div>
+                  <div class="roi-label">Disponibilidade constante dos serviços</div>
+                </div>
+                <div class="roi-item">
+                  <div class="roi-value">~30s</div>
+                  <div class="roi-label">Tempo médio de resposta ao lead</div>
+                </div>
+                <div class="roi-item">
+                  <div class="roi-value">0</div>
+                  <div class="roi-label">Respostas repetitivas feitas por você</div>
+                </div>
+                <div class="roi-item">
+                  <div class="roi-value">100%</div>
+                  <div class="roi-label">Das conversas sob seu controle se precisar</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 04 · RECURSOS ───────────────────────────── -->
+    <section class="section" id="funcionalidades">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-tag">04 · Funcionalidades</span>
+          <h2 class="section-title">Tudo que o atendimento<br>do seu negócio precisa</h2>
+          <p class="section-desc">Deixe o trabalho pesado do WhatsApp no piloto automático com recursos desenvolvidos focando em conversão de clientes locais.</p>
+        </div>
+        
+        <div class="features-container reveal">
+          <div class="feature-row">
+            <div class="feature-name">Atendimento 24/7</div>
+            <div class="feature-desc">Seus clientes respondidos na hora, inclusive de madrugada, finais de semana e feriados nacionais.</div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-name">Informações do Negócio</div>
+            <div class="feature-desc">Endereço, mapa, serviços, regras e políticas de cancelamento detalhadas de forma exata e confiável.</div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-name">Agendamento</div>
+            <div class="feature-desc">Conduz o fluxo completo de reserva (nome, horário preferido, aviso de vagas) diretamente no chat.</div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-name">Escalonamento Humano</div>
+            <div class="feature-desc">Identifica quando uma dúvida é complexa e solicita intervenção humana de forma educada, sem deixar o cliente no vácuo.</div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-name">Tom de Voz Humano</div>
+            <div class="feature-desc">Fala no tom de voz pré-definido pelo dono: semiformal, amigável, acolhedor, com uso ponderado de emojis e sem termos técnicos de robô.</div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-name">Atualizações Mensais</div>
+            <div class="feature-desc">Ajustes estruturais em tabelas de preços, novidades na grade ou regras comerciais de forma rápida em até 48h úteis.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 05 · PLANOS E PREÇOS ────────────────────── -->
+    <section class="section" id="planos" style="background-color: var(--neutral-100);">
+      <div class="container">
+        <div class="reveal" style="text-align: center; margin-bottom: 50px;">
+          <span class="section-tag" style="margin: 0 auto 12px;">05 · Planos e Investimento</span>
+          <h2 class="section-title">Assinatura mensal,<br>sem burocracia</h2>
+          <p class="section-desc" style="margin: 0 auto 20px;">Experimente sem riscos. 14 dias de teste gratuito com clientes reais antes do primeiro pagamento.</p>
+        </div>
+
+        <!-- Toggle de Faturamento Recorrente -->
+        <div class="pricing-toggle-container reveal">
+          <span class="toggle-label active" id="label-monthly">Mensal</span>
+          <button class="pricing-toggle-btn" id="pricing-toggle" aria-label="Alterar faturamento">
+            <span class="toggle-switch"></span>
+          </button>
+          <span class="toggle-label" id="label-semi">Semestral <span class="discount-badge">Setup Grátis + Até 17% OFF</span></span>
+        </div>
+        
+        <div class="pricing-grid">
+          <!-- Plano Essencial -->
+          <div class="pricing-card reveal">
+            <span class="plan-name">Essencial</span>
+            <div class="plan-price-wrapper">
+              <span class="plan-currency">R$</span>
+              <span class="plan-price" id="price-essential">297</span>
+              <span class="plan-period">/mês</span>
+            </div>
+            <span class="plan-setup paid" id="setup-essential">Setup único de R$ 197</span>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+              <li>Agente de IA configurado para seu negócio</li>
+              <li>Respostas automáticas completas 24/7</li>
+              <li>Fluxo de agendamentos no chat</li>
+              <li>Escalonamento para atendimento humano</li>
+              <li class="diff">Até 2 atualizações de dados por mês</li>
+              <li>Suporte padrão (resposta em até 48h úteis)</li>
+              <li>14 dias de teste grátis</li>
+            </ul>
+            <button class="btn btn-outline btn-trial-trigger btn-block-mobile" id="btn-plan-essential" style="width: 100%;">Começar Teste Grátis</button>
+          </div>
+          
+          <!-- Plano Completo (Featured) -->
+          <div class="pricing-card featured glowing-card reveal">
+            <span class="plan-badge">Mais Vendido</span>
+            <span class="plan-name">Completo</span>
+            <div class="plan-price-wrapper">
+              <span class="plan-currency">R$</span>
+              <span class="plan-price" id="price-complete">397</span>
+              <span class="plan-period">/mês</span>
+            </div>
+            <span class="plan-setup free" id="setup-complete">Setup Gratuito (Contrato de 3 meses)</span>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+              <li>Tudo do plano Essencial</li>
+              <li class="diff">Landing page exclusiva inclusa</li>
+              <li class="diff">Visual extraído automaticamente do seu Instagram</li>
+              <li class="diff">Relatório mensal com insights e métricas</li>
+              <li>Suporte prioritário (resposta em até 48h úteis)</li>
+              <li class="diff">Isenção da taxa de setup de R$ 197</li>
+              <li>14 dias de teste grátis</li>
+            </ul>
+            <button class="btn btn-amber btn-trial-trigger btn-block-mobile" id="btn-plan-complete" style="width: 100%;">Começar Teste Grátis</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 06 · COMO INICIAR ────────────────────────── -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <div class="reveal" style="text-align: center; margin-bottom: 50px;">
+          <span class="section-tag" style="margin: 0 auto 12px;">06 · Próximos Passos</span>
+          <h2 class="section-title">Como começamos?</h2>
+          <p class="section-desc" style="margin: 0 auto 20px;">Colocamos seu agente inteligente no ar em 5 passos simples.</p>
+        </div>
+        
+        <div class="solution-grid">
+          <div class="steps-list reveal">
+            <div class="step-item">
+              <span class="step-num">1</span>
+              <div>
+                <h4 class="step-title" style="color: var(--neutral-900);">Solicitação do Teste</h4>
+                <p class="step-desc" style="color: var(--neutral-600);">Clique em um dos botões de teste grátis e informe os dados básicos do seu negócio.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">2</span>
+              <div>
+                <h4 class="step-title" style="color: var(--neutral-900);">Alinhamento de Informações</h4>
+                <p class="step-desc" style="color: var(--neutral-600);">Conversamos por WhatsApp ou chamada rápida para detalhar serviços, horários e preços.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">3</span>
+              <div>
+                <h4 class="step-title" style="color: var(--neutral-900);">Publicação em 48h</h4>
+                <p class="step-desc" style="color: var(--neutral-600);">Configuramos e ativamos a IA no seu número. A partir desse momento ele responde sozinho.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">4</span>
+              <div>
+                <h4 class="step-title" style="color: var(--neutral-900);">14 Dias de Teste Real</h4>
+                <p class="step-desc" style="color: var(--neutral-600);">Monitore o agente atendendo clientes reais e agendando. Veja o retorno na prática antes de pagar.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">5</span>
+              <div>
+                <h4 class="step-title" style="color: var(--neutral-900);">Escolha se Quer Continuar</h4>
+                <p class="step-desc" style="color: var(--neutral-600);">Ao final do teste, você escolhe se assina o plano ativo ou desliga o serviço sem nenhuma cobrança.</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="reveal" style="display: flex; flex-direction: column; justify-content: center; align-items: center; border: 1px dashed var(--green-primary); padding: 40px; border-radius: var(--radius-lg); background-color: var(--white);">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width: 60px; height: 60px; color: var(--green-primary); margin-bottom: 20px;">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <h3 style="font-family: var(--font-serif); font-size: 24px; margin-bottom: 12px; text-align: center;">48 Horas para Mudar seu Atendimento</h3>
+            <p style="font-size: 14px; color: var(--neutral-600); text-align: center; line-height: 1.6; margin-bottom: 24px; font-weight: 300;">O setup é feito de forma assistida por nossa equipe. Você não precisa mexer em linhas de código ou ter conhecimentos de informática.</p>
+            <button class="btn btn-amber btn-trial-trigger" id="btn-como-funciona-cta">Iniciar Agora</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── FINAL CTA BANNER ────────────────────────── -->
+    <section class="cta-banner">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-tag" style="margin: 0 auto 12px; color: var(--green-primary);">Comece Hoje</span>
+          <h2 class="cta-title">Pronto para iniciar seu<br>teste grátis de 14 dias?</h2>
+          <p class="cta-sub">Configure seu agente inteligente e garanta que seu negócio nunca mais perca clientes por demora no WhatsApp.</p>
+          <button class="btn btn-primary btn-trial-trigger" id="btn-final-cta">Quero Meu Teste Grátis</button>
+          <p class="cta-validity">Proposta comercial válida por 30 dias · Sem fidelidade obrigatória no plano Essencial</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ─── FOOTER ───────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 <strong>Atendja</strong> · Agente Inteligente · Belo Horizonte / Regional MG</p>
+      <p style="font-size: 9px; opacity: 0.5; margin-top: 10px; text-transform: none;">Todos os direitos reservados. Uso exclusivo e sob termos de serviço confidenciais.</p>
+    </div>
+  </footer>
+
+  <!-- ─── MULTI-STEP MODAL SIGNUP ──────────────────── -->
+  <div class="modal-overlay" id="signup-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Fechar">&times;</button>
+      
+      <!-- Cabeçalho do Modal -->
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-card-title">Personalização de Cadastro</h3>
+        <p class="modal-subtitle" id="modal-card-subtitle">Passo 1 de 3 | Informações do Negócio</p>
+        
+        <div class="modal-progress">
+          <div class="progress-bar active" id="prog-step-1"></div>
+          <div class="progress-bar" id="prog-step-2"></div>
+          <div class="progress-bar" id="prog-step-3"></div>
+        </div>
+      </div>
+      
+      <form id="signup-form">
+        <!-- Corpo do Modal -->
+        <div class="modal-body">
+          
+          <!-- PASSO 1: DADOS BÁSICOS -->
+          <div class="form-step active" data-step="1" id="step-1">
+            <div class="form-group">
+              <label for="owner-name">Seu Nome</label>
+              <input type="text" id="owner-name" name="ownerName" placeholder="Ex: Carlos Silva" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="whatsapp-num">WhatsApp para Contato</label>
+              <input type="tel" id="whatsapp-num" name="whatsappNum" placeholder="Ex: (38) 99999-9999" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="business-name">Nome da sua Empresa</label>
+              <input type="text" id="business-name" name="businessName" placeholder="Ex: CrossFit Curvelo" required>
+            </div>
+          </div>
+          
+          <!-- PASSO 2: SELEÇÃO DE NICHO -->
+          <div class="form-step" data-step="2" id="step-2">
+            <div class="form-group">
+              <label>Selecione o Segmento do seu Negócio</label>
+              <div class="niche-select-grid">
+                <div class="niche-select-card selected" data-value="gym">
+                  <span class="niche-select-icon">🏋️</span>
+                  <span class="niche-select-name">CrossFit / Academia</span>
+                </div>
+                <div class="niche-select-card" data-value="laundry">
+                  <span class="niche-select-icon">👗</span>
+                  <span class="niche-select-name">Lavanderia</span>
+                </div>
+                <div class="niche-select-card" data-value="salon">
+                  <span class="niche-select-icon">💇</span>
+                  <span class="niche-select-name">Salão / Barbearia</span>
+                </div>
+                <div class="niche-select-card" data-value="pilates">
+                  <span class="niche-select-icon">🧘</span>
+                  <span class="niche-select-name">Pilates / Yoga</span>
+                </div>
+                <div class="niche-select-card" data-value="clinic">
+                  <span class="niche-select-icon">🏥</span>
+                  <span class="niche-select-name">Clínica / Consultório</span>
+                </div>
+                <div class="niche-select-card" data-value="other">
+                  <span class="niche-select-icon">⚙️</span>
+                  <span class="niche-select-name">Outro Segmento</span>
+                </div>
+              </div>
+              <input type="hidden" id="selected-niche" name="niche" value="gym">
+            </div>
+          </div>
+          
+          <!-- PASSO 3: PRÉ-PERSONALIZAÇÃO -->
+          <div class="form-step" data-step="3" id="step-3">
+            <div class="form-group">
+              <label for="instagram-url">Instagram da Empresa (Opcional)</label>
+              <input type="url" id="instagram-url" name="instagramUrl" placeholder="Ex: https://instagram.com/suaempresa">
+              <small style="font-size: 11px; color: var(--neutral-600); display: block; margin-top: 4px; font-weight: 300;">Usamos para extrair fotos e cores do seu negócio no plano Completo.</small>
+            </div>
+            
+            <div class="form-group">
+              <label for="brand-color">Cor Principal da Marca (Opcional)</label>
+              <select id="brand-color" name="brandColor">
+                <option value="#10B981" selected>Verde Primário Atendja (#10B981)</option>
+                <option value="#3B82F6">Azul Royal (#3B82F6)</option>
+                <option value="#EF4444">Vermelho Esporte (#EF4444)</option>
+                <option value="#F59E0B">Âmbar e Ouro (#F59E0B)</option>
+                <option value="#8B5CF6">Roxo Moderno (#8B5CF6)</option>
+                <option value="custom">Outra (Alinharemos no Onboarding)</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="plan-select">Plano de Preferência</label>
+              <select id="plan-select" name="plan">
+                <option value="essential">Plano Essencial | R$ 297/mês (+ Setup R$ 197)</option>
+                <option value="complete" selected>Plano Completo | R$ 397/mês (Setup Grátis)</option>
+              </select>
+            </div>
+          </div>
+          
+        </div>
+        
+        <!-- Rodapé com botões de navegação -->
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" id="btn-modal-prev" style="display: none;">Voltar</button>
+          <button type="button" class="btn btn-primary" id="btn-modal-next">Avançar</button>
+          <button type="submit" class="btn btn-amber" id="btn-modal-submit" style="display: none;">Iniciar Teste Grátis</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="index.js"></script>
+</body>
+</html>
